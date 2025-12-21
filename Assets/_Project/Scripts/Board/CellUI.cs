@@ -14,4 +14,9 @@ public class CellUI : MonoBehaviour
 
         gameObject.SetActive(type != CellType.Empty);
     }
+
+    public void ClearJelly()
+    {
+        if (jellyOverlay) jellyOverlay.gameObject.SetActive(false);
+    }
 }

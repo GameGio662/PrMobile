@@ -11,6 +11,8 @@ public enum CellType
 [CreateAssetMenu(menuName = "Match3/Level Definition")]
 public class LevelDefinition : ScriptableObject
 {
+    public string levelId = "Level_01";
+
     [Header("Board")]
     public int width = 8;
     public int height = 8;
